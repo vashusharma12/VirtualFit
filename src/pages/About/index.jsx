@@ -35,12 +35,12 @@ export default function About() {
 
       <WhyVirtualFit />
 
-      <section className="mx-auto max-w-3xl px-4 pb-6 sm:px-6" aria-labelledby="built-heading">
+      {/* <section className="mx-auto max-w-3xl px-4 pb-6 sm:px-6" aria-labelledby="built-heading">
         <h2 id="built-heading" className="text-3xl font-bold">Who built this</h2>
         <p className="mt-3 text-muted">
           VirtualFit is a portfolio project: a full-stack web app with a React front end and a Node server, built to show how a size-recommendation and virtual try-on product can be put together carefully, including the privacy side of handling photos of people.
         </p>
-      </section>
+      </section> */}
       <CtaBanner />
     </>
   )
